@@ -5,7 +5,7 @@
  */
 import { memo, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
-import { Sparkles, Gift, Phone, Shirt, Film, MapPin, Calendar } from "lucide-react";
+import { Sparkles, Gift, Shirt, Film, Calendar } from "lucide-react";
 import ParticleCanvas from "@/components/ParticleCanvas";
 import { CulturalEmblem } from "@/components/icons/CulturalEmblems";
 import IllustratedMapCard from "@/components/mechanics/IllustratedMapCard";

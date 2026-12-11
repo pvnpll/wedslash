@@ -4,7 +4,7 @@ import { useParams, useSearchParams } from "next/navigation";
 import { TEMPLATES } from "@/lib/templates";
 import { useInvite } from "@/store/useInvite";
 import InviteRenderer from "@/components/InviteRenderer";
-import { ThemeSelector, THEME_PRESETS } from "@/components/ThemeSelector";
+import { ThemeSelector } from "@/components/ThemeSelector";
 import type { ThemePreset } from "@/components/ThemeSelector";
 
 export default function InviteClient() {
